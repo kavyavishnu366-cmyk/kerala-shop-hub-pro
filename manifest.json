@@ -1,8 +1,9 @@
 {
-  "name": "Kerala Shop Hub",
-  "short_name": "Shop Hub",
-  "start_url": ".",
-  "scope": ".",
+  "name": "Kerala Shop Hub Pro",
+  "short_name": "Shop Hub Pro",
+  "description": "Search Anything. Buy Anywhere in Kerala. Find shops, workshops, showrooms and hotels across Kerala.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#064e3b",
   "theme_color": "#064e3b",
@@ -11,7 +12,13 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
