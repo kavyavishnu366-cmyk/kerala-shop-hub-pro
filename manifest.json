@@ -1,0 +1,17 @@
+{
+  "name": "Kerala Shop Hub",
+  "short_name": "Shop Hub",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
